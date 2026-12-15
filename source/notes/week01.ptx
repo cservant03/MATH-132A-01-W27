@@ -1,35 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="notes-week-01">
-  <title>Week 1</title>
+<section xml:id="theme-blocks">
+      <title>Block Sampler</title>
+      <objectives>
+        <ul><li><p>Compare the headings, borders, backgrounds, and spacing of the blocks below.</p></li></ul>
+      </objectives>
+      <introduction>
+        <p>Five fictional bus waits lasted <m>2, 4, 4, 6, 9</m> minutes. Open any collapsed heading to see the body of its block.</p>
+      </introduction>
 
-  <introduction>
-    <p>
-      This is an outline of the topics we covered in the first week of class.
-    </p>
-  </introduction>
+      <subsection xml:id="tb-course-notes">
+        <title>Course Notes and Formulas</title>
+        <definition xml:id="tb-mean">
+          <title>Sample mean</title>
+          <statement><p>The <term>sample mean</term> is the sum of the observations divided by the sample size.</p></statement>
+        </definition>
+        <assemblage>
+          <title>Formula and R Code</title>
+          <p><md><mrow>\bar{x}=\dfrac{\sum_{i=1}^{n}x_i}{n}</mrow></md></p>
+          <p>In R, use <c>mean(x)</c>.</p>
+        </assemblage>
+        <example>
+          <title>Mean wait</title>
+          <statement><p>Use <xref ref="tb-mean"/> to find the mean wait.</p></statement>
+          <solution><p>The five waits total 25 minutes, so <m>\bar{x}=25/5=5</m> minutes.</p></solution>
+        </example>
+        <question><p>Which wait occurs most often?</p></question>
+        <problem><p>Replace the 9-minute wait with a value that makes the mean 6 minutes.</p></problem>
+        <data><p>The recorded waits, in order of collection, were <m>4, 9, 2, 6, 4</m> minutes.</p></data>
+        <computation><p>The range is <m>9-2=7</m> minutes.</p></computation>
+        <technology>
+          <p>Arrange the waits from shortest to longest with this R command.</p>
+          <p><cd>sort(c(4, 9, 2, 6, 4))</cd></p>
+        </technology>
+      </subsection>
 
-  <!-- Can also be <handout> instead of <subsection> to get a printable version -->
-  <subsection>
-    <title>Monday 8/22</title>
+      <subsection xml:id="tb-results">
+        <title>Mathematical Statements and Proofs</title>
+        <theorem>
+          <title>Shifting the mean</title>
+          <statement><p>Adding <m>c</m> to each observation increases the mean by <m>c</m>.</p></statement>
+          <proof><p>The total increases by <m>nc</m>. Dividing the new total by <m>n</m> gives <m>\bar{x}+c</m>.</p></proof>
+        </theorem>
+        <lemma><p>Adding 1 minute to each of five waits adds 5 minutes to their total.</p></lemma>
+        <corollary><p>If each wait increases by 1 minute, the mean becomes 6 minutes.</p></corollary>
+        <proposition><p>Reordering the waits preserves their mean.</p></proposition>
+        <claim><p>At least three of the five waits were 4 minutes or longer.</p></claim>
+        <fact><p>The sample contains exactly two 4-minute waits.</p></fact>
+        <identity><p><m>\sum_{i=1}^{n}(x_i-\bar{x})=0</m>.</p></identity>
+        <algorithm><p>To find the median, sort the data. For odd <m>n</m>, take the middle value. For even <m>n</m>, average the two middle values.</p></algorithm>
+        <axiom><statement><p>The probability of the entire sample space equals 1.</p></statement></axiom>
+        <principle><statement><p>Compare all the waits using a common unit.</p></statement></principle>
+        <assumption><statement><p>Assume the recorder used the same starting rule for each wait.</p></statement></assumption>
+        <hypothesis><statement><p>The population mean wait on this route is 5 minutes.</p></statement></hypothesis>
+        <conjecture><statement><p>The evening route has a higher median wait than the morning route.</p></statement></conjecture>
+        <heuristic><statement><p>Sketch the distribution before choosing a summary statistic.</p></statement></heuristic>
+        <proof>
+          <title>Why the median lies between the extremes</title>
+          <case><title>Odd sample size</title><p>The median is one of the sorted observations.</p></case>
+          <case><title>Even sample size</title><p>The median lies halfway between the two middle observations, both within the data range.</p></case>
+        </proof>
+      </subsection>
 
-    <p>
-    </p>
-  </subsection>
+      <subsection xml:id="tb-notes">
+        <title>Remarks and Asides</title>
+        <remark><p>The mean and median summarize the same five rides.</p></remark>
+        <convention><p>Write <m>n</m> for the number of observed rides.</p></convention>
+        <note><p>Both occurrences of 4 belong in the calculation.</p></note>
+        <observation><p>Four of the five waits fall between 2 and 6 minutes, inclusive.</p></observation>
+        <warning><p>A missing wait and a recorded wait of zero have different meanings.</p></warning>
+        <insight><p>Changing the longest wait from 9 to 19 raises the mean by 2 minutes while the median stays at 4.</p></insight>
+        <aside><title>A timing detail</title><p>The clock starts when the rider reaches the stop.</p></aside>
+        <biographical><title>Meet the recorder</title><p>Maya, the rider in this fictional study, takes the morning bus.</p></biographical>
+        <historical><title>The first logbook</title><p>In the first week of the study, Maya recorded the waits on paper.</p></historical>
+      </subsection>
 
+      <subsection xml:id="tb-student-work">
+        <title>Exercises, Tasks, and Projects</title>
+        <exercise>
+          <title>Inline exercise</title>
+          <statement><p>What proportion of the waits were exactly 4 minutes?</p></statement>
+          <hint><p>Count the 4s and divide by the number of rides.</p></hint>
+          <answer><p><m>2/5=0.40</m>.</p></answer>
+          <solution><p>Two of the five rides had a 4-minute wait, so the proportion is 0.40.</p></solution>
+        </exercise>
+        <activity>
+          <title>Compare two summaries</title>
+          <introduction><p>Replace the longest wait with 19 minutes.</p></introduction>
+          <task><p>Find the new mean.</p></task>
+          <task><p>Find the new median.</p></task>
+          <conclusion><p>Which summary changed more?</p></conclusion>
+        </activity>
+        <exploration><p>Can changing just the 9-minute observation ever move the median? Explain.</p></exploration>
+        <investigation><p>Plan how you would compare two routes at the same time of day.</p></investigation>
+        <project>
+          <prelude><p>Agree on how to time a wait before you start.</p></prelude>
+          <statement><p>Collect a week of waits, graph their distribution, and describe a typical ride.</p></statement>
+          <postlude><p>Compare your definition of a typical ride with a classmate's.</p></postlude>
+        </project>
+      </subsection>
 
-  <subsection>
-    <title>Wednesday 8/24</title>
+      <subsection xml:id="tb-open">
+        <title>Open Questions About the Route</title>
+        <openproblem>
+          <statement><p>How could we estimate a typical wait for all riders on this route?</p></statement>
+          <context><p>Riders arrive at several stops and at different times of day.</p></context>
+          <discussion><p>Sampling rides and sampling riders could give different results.</p></discussion>
+          <opinion><p>Maya would report both the mean and the median.</p></opinion>
+          <status><p>So far, the class has observations from one stop.</p></status>
+          <suggestion><p>Add a second stop and record the time of each observation.</p></suggestion>
+        </openproblem>
+        <openquestion><statement><p>How variable are waits after 6 p.m.?</p></statement></openquestion>
+        <openconjecture><statement><p>For this route, the median weekend wait exceeds the median weekday wait.</p></statement></openconjecture>
+      </subsection>
 
-    <p>
-    </p>
-  </subsection>
+      <subsection xml:id="tb-displays">
+        <title>Figures, Tables, Lists, and Code</title>
+        <figure>
+          <caption>Three landmarks in the sorted waits, in minutes.</caption>
+          <p><md><mrow>\underbrace{2}_{\text{minimum}}\qquad \underbrace{4}_{\text{median}}\qquad \underbrace{9}_{\text{maximum}}</mrow></md></p>
+        </figure>
+        <table>
+          <title>Frequency of each wait</title>
+          <tabular>
+            <row header="yes"><cell>Wait (min)</cell><cell>Frequency</cell></row>
+            <row><cell>2</cell><cell>1</cell></row>
+            <row><cell>4</cell><cell>2</cell></row>
+            <row><cell>6</cell><cell>1</cell></row>
+            <row><cell>9</cell><cell>1</cell></row>
+          </tabular>
+        </table>
+        <listing>
+          <title>Summarize the waits in R</title>
+          <program language="r"><code>x &lt;- c(2, 4, 4, 6, 9)
+mean(x)
+median(x)</code></program>
+        </listing>
+        <console prompt="&gt; "><input>mean(c(2, 4, 4, 6, 9))</input><output>[1] 5</output></console>
+        <list>
+          <title>Check a data summary</title>
+          <ol marker="(a)">
+            <li><p>Check the units.</p></li>
+            <li><p>Report the sample size.</p></li>
+          </ol>
+        </list>
+        <paragraphs>
+          <title>Two summaries side by side</title>
+          <sidebyside widths="48% 48%">
+            <p><alert>Mean</alert> <m>5</m> minutes</p>
+            <p><alert>Median</alert> <m>4</m> minutes</p>
+          </sidebyside>
+        </paragraphs>
+        <blockquote><p>Four minutes felt typical. Nine felt like a long wait.</p><attribution>Maya's field notes</attribution></blockquote>
+        <pre>Bus waits (min)    02  04  04  06  09</pre>
+        <poem><title>At the Stop</title><stanza><line>I count the minutes on my watch.</line><line>The bus turns in at nine.</line></stanza></poem>
+        <p>A <em>typical</em> wait depends on the summary you choose.<fn>Here the mean is one minute above the median.</fn></p>
+        <p><dl><li><title>Range</title><p>The distance from the minimum to the maximum.</p></li></dl></p>
+        <fragment xml:id="tb-r-fragment"><title>R code fragment</title><code>median(c(2, 4, 4, 6, 9))</code></fragment>
+        <sage type="display"><input>median([2, 4, 4, 6, 9])</input></sage>
+        <paragraphs>
+          <title>Definitions in this sampler</title>
+          <list-of elements="definition" scope="section"/>
+        </paragraphs>
+      </subsection>
 
-
-  <subsection>
-    <title>Friday 8/26</title>
-
-    <p>
-    </p>
-  </subsection>
-</section>
+      <reading-questions>
+        <exercise><p>What does the value <m>n=5</m> tell you about the data?</p></exercise>
+      </reading-questions>
+      <exercises>
+        <exercisegroup>
+          <title>Changing the data</title>
+          <introduction><p>Use the original five waits for each exercise.</p></introduction>
+          <exercise><p>Double every wait. Find the new mean.</p></exercise>
+          <exercise><p>Add 3 minutes to every wait. Find the new range.</p></exercise>
+        </exercisegroup>
+      </exercises>
+      <worksheet>
+        <title>Worksheet View</title>
+        <exercise><p>The median wait was <fillin characters="4"/> minutes.</p></exercise>
+      </worksheet>
+      <handout>
+        <title>Handout View</title>
+        <p><alert>Field reminder.</alert> Record the stop, time of day, and wait in minutes.</p>
+      </handout>
+      <outcomes>
+        <ul><li><p>Identify the styles you want to use for definitions, practice, and reference material.</p></li></ul>
+      </outcomes>
+      <conclusion><p>Revisit <xref ref="tb-mean"/> to compare a cross-reference with the original definition.</p></conclusion>
+    </section>

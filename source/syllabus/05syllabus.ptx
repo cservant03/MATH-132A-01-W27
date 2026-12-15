@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="syllabus05">
+  <title>MATH 132A 05 Syllabus</title>
+  
+  <subsection>
+    <title>Instructor Information</title>
+    <p>
+      <dl>
+        <li>
+          <title>Instructor</title>
+          <p>
+            Christopher Servant
+          </p>
+        </li>
+        <li>
+          <title>Pronouns</title>
+          <p>
+            he/him
+          </p>
+        </li>
+        <li>
+          <title>Phone Number</title>
+          <p>
+            <url href="tel:19899644894">(989) 964-4894</url>
+          </p>
+        </li>
+        <li>
+          <title>Email</title>
+          <p>
+            <url href="mailto:cservant@svsu.edu">cservant@svsu.edu</url>  
+          </p>
+        </li>
+        <li>
+          <title>Office</title>
+          <p>
+            SW 340
+          </p>
+        </li>
+        <li>
+          <title>Student Hours</title>
+          <p>
+            <dl>
+              <li>
+                <title>To Be Determined</title>
+                <p>
+                </p>
+              </li>
+            </dl>
+          </p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      <alert>Note:</alert> Please do not contact your instructor via Canvas. Only use his email or phone above.
+    </p>
+
+    <p>
+      <alert>Note:</alert> If you need a more private appoinment to discuss grades or another personal matter, additional student hours can be made to meet in my office or via ZOOM.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Course Information</title>
+    <p>
+      <dl>
+        <li>
+          <title>Course Dates</title>
+          <p>
+            January 11, 2027 - May 1, 2027
+          </p>
+        </li>
+        <li>
+          <title>Meeting Times</title>              
+          <p>
+            M, W: 10:30 AM - 12:20 PM
+          </p>
+        </li>
+        <li>
+          <title>Location</title>              
+          <p>
+            Brown Hall 107
+          </p>
+        </li>
+        <li>
+          <title>Credits</title>              
+          <p>
+            4
+          </p>
+        </li>
+        <li>
+          <title>Prerequisites</title>              
+          <p>
+            All Math Basic Skills or equivalent must be completed prior to taking this course. This is done by passing MATH 082 or MATH 072 with a C or higher.
+          </p>
+        </li>
+      </dl>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Course Description</title>
+    <p>
+      In this introduction to statistical methodology, students identify methods of acquiring, organizing and analyzing data so as to make decisions and respond to arguments. Topics include graphical representation of data, probability distributions, confidence intervals and hypothesis test, parametric and non-parametric techniques, regression and correlation, and analysis of variance. Includes applications from many arenas such as business, politics, medicine and health, the social and behavioral sciences, education and environmental science.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Course Matrials</title>
+    <p>
+      <dl>
+        <li>
+          <title>Text</title>
+          <p>
+            <pubtitle>Introductory Statistics</pubtitle> by David Diez, Mine Çetinkaya-Rundel, Christopher D Barr
+          </p>
+          <p>
+            You can view an online copy of this free, open source textbook at <url href="https://pretextbooks.github.io/introductory-statistics/frontmatter.html">Introductory Statistics</url>.
+          </p>
+        </li>
+        <li>
+          <title>Software</title>
+          <p>
+            A statistical program called R via R studio to perform statistical calculations in this course. This is free software. There will tutorial videos and lectures provided to learn this program.
+          </p>
+        </li>
+      </dl>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Course Objectives</title>
+    <p>
+      This General Education course introduces fundamental algebraic terminology and skills; demonstrates how ingenuity and creativity are essential in developing mathematical models to solve real world problems; cultivates critical thinking and logical reasoning for effective problem solving and rational decision-making in a complex technological society; and develops communication skills for translating real world situations into symbolic mathematical relationships and for interpreting mathematical results within their real world contexts.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Course Outcomes and Assessments</title>
+
+    <p>
+      I track your progress on each of the 20 course outcomes separately.
+    </p>
+
+    <tabular halign="left" valign="top" row-headers="yes"
+            top="minor" bottom="minor">
+      <col width="30%"/>
+      <col width="35%"/>
+      <col width="35%"/>
+
+      <row header="yes" bottom="medium">
+        <cell><p>Outcome group</p></cell>
+        <cell><p>Which assessments count?</p></cell>
+        <cell><p>How do I complete each outcome?</p></cell>
+      </row>
+
+      <row>
+        <cell>
+          <p>Statistical Foundations (StF 1-8)</p>
+        </cell>
+        <cell>
+          <p>Unit exam, exam retake, and final exam</p>
+        </cell>
+        <cell>
+          <p>
+            Meet the standard on at least 1 of the 3 attempts.
+          </p>
+        </cell>
+      </row>
+
+      <row>
+        <cell>
+          <p>Statistical Applications (StA 1-11)</p>
+        </cell>
+        <cell>
+          <p>Unit exam, exam retake, final exam, and final project</p>
+        </cell>
+        <cell>
+          <p>
+            Meet the standard on at least 2 of the 4 attempts.
+          </p>
+        </cell>
+      </row>
+
+      <row>
+        <cell>
+          <p>Prepare, Participate, and Practice (PPP 1)</p>
+        </cell>
+        <cell>
+          <p>
+            Readings, discussion board posts, in-class worksheets,
+            and homework
+          </p>
+        </cell>
+        <cell>
+          <p>
+            Earn at least 80% of the total points available across
+            these activities combined.
+          </p>
+        </cell>
+      </row>
+    </tabular>
+
+    <paragraphs>
+      <title>Prepare, Participate, and Practice (PPP 1)</title>
+
+      <p>
+        <dl width="medium">
+
+          <li>
+            <title>Prepare</title>
+            <p>
+              Before class, complete the assigned reading and post on the
+              discussion board. You may ask a question or answer a classmate's
+              question about the reading, class material, or homework.
+            </p>
+          </li>
+
+          <li>
+            <title>Participate</title>
+            <p>
+              During class, work through the worksheets. I use your work on
+              these worksheets to assess your participation.
+            </p>
+          </li>
+
+          <li>
+            <title>Practice</title>
+            <p>
+              Complete the homework outside of class to practice the skills
+              you are learning.
+            </p>
+          </li>
+
+        </dl>
+      </p>
+
+      <p>
+        All of these activities contribute to your PPP 1 percentage. You
+        complete PPP 1 by earning at least 80% of the total points available
+        across all four activities.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Unit Exams and Retakes</title>
+
+      <p>
+        You will take three unit exams during the semester. An exam may
+        include 2-5 questions for a single outcome. I consider your answers
+        to those questions together and assign one rating for that outcome.
+        The entire set of questions counts as one attempt.
+      </p>
+
+      <p>
+        You may retake each unit exam once at the Testing Center during
+        its scheduled retake period.
+      </p>
+
+      <tabular halign="left" valign="top" row-headers="yes"
+              top="minor" bottom="minor">
+        <col width="22%"/>
+        <col width="30%"/>
+        <col width="48%"/>
+
+        <row header="yes" bottom="medium">
+          <cell><p>Unit exam</p></cell>
+          <cell><p>Exam date</p></cell>
+          <cell><p>Retake dates</p></cell>
+        </row>
+
+        <row>
+          <cell><p>Exam 1</p></cell>
+          <cell><p>February 3</p></cell>
+          <cell><p>February 15-19</p></cell>
+        </row>
+
+        <row>
+          <cell><p>Exam 2</p></cell>
+          <cell><p>March 15</p></cell>
+          <cell><p>March 29-April 2</p></cell>
+        </row>
+
+        <row>
+          <cell><p>Exam 3</p></cell>
+          <cell><p>April 12</p></cell>
+          <cell><p>April 19-23</p></cell>
+        </row>
+      </tabular>
+
+      <p>
+        On the retake, you may choose any unfinished outcomes from that
+        unit. This includes Statistical Applications outcomes for which
+        you have already met the standard once.
+      </p>
+
+      <p>
+        For each outcome you select, you will receive a new set of questions
+        that assesses the same skills. The changes go beyond substituting
+        different numbers into the original problems. Each set counts as
+        one additional attempt for that outcome.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Final Assessments</title>
+
+      <p>
+        <dl width="medium">
+
+          <li>
+            <title>Final project</title>
+            <p>
+              The final project gives you another opportunity to meet the
+              standard for Statistical Applications outcomes. I will share
+              the project instructions separately.
+            </p>
+
+            <p><alert>The final project is due at 11:59 PM on April 23rd.</alert></p>
+          </li>
+
+          <li>
+            <title>Cumulative final exam</title>
+            <p>
+              The final exam covers all three units. Answer only the sets
+              of questions for the StF and StA outcomes you still need.
+              You may skip the entire set for any outcome marked
+              <q>Complete</q>.
+            </p>
+
+            <p><alert>The final exam will take place at 8:30 AM on April 26th.</alert></p>
+          </li>
+
+        </dl>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>How I Evaluate Your Work</title>
+
+      <p>
+        For each statistical outcome, I look at what your work shows about
+        your understanding. You can demonstrate that understanding in
+        different ways.
+      </p>
+
+      <tabular halign="left" valign="top" row-headers="yes"
+              top="minor" bottom="minor">
+        <col width="34%"/>
+        <col width="66%"/>
+
+        <row header="yes" bottom="medium">
+          <cell><p>Assessment rating</p></cell>
+          <cell><p>What it means for this attempt</p></cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Meets Standards</p>
+          </cell>
+          <cell>
+            <p>
+              Your work demonstrates the understanding required
+              for this outcome.
+            </p>
+          </cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Needs Minor Revisions</p>
+          </cell>
+          <cell>
+            <p>
+              Your work suggests that you understand the material,
+              but a minor mistake needs clarification.
+            </p>
+          </cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Not Yet Meeting Standards</p>
+          </cell>
+          <cell>
+            <p>
+              Your work does not yet show the understanding required
+              for this outcome. You can try again on a remaining
+              assessment.
+            </p>
+          </cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Not Attempted</p>
+          </cell>
+          <cell>
+            <p>
+              You did not attempt this outcome on this assessment.
+            </p>
+          </cell>
+        </row>
+      </tabular>
+    </paragraphs>
+
+    <paragraphs>
+      <title>How to Address Minor Revisions</title>
+
+      <p>
+        If you receive <alert>Needs Minor Revisions</alert>, you may meet with me
+        outside of class to explain your work verbally. Be ready to walk me
+        through your reasoning and explain how you would correct the mistake.
+      </p>
+
+      <p>
+        Meeting with me does not guarantee credit. If your explanation
+        demonstrates that you understand the material, I will change your
+        original rating to <q>Meets Standards</q>. You earn credit for
+        the original attempt without using a retake.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>How to Read Your Progress</title>
+
+      <p>
+        Your overall status shows your progress toward completing an outcome
+        across all assessments.
+      </p>
+
+      <tabular halign="left" valign="top" row-headers="yes"
+              top="minor" bottom="minor">
+        <col width="34%"/>
+        <col width="66%"/>
+
+        <row header="yes" bottom="medium">
+          <cell><p>Outcome status</p></cell>
+          <cell><p>What it means</p></cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Complete</p>
+          </cell>
+          <cell>
+            <p>
+              You have met all the requirements for this outcome.
+            </p>
+          </cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>In Progress</p>
+          </cell>
+          <cell>
+            <p>
+              You have started working on this outcome and have
+              at least one requirement left to meet.
+            </p>
+          </cell>
+        </row>
+
+        <row>
+          <cell>
+            <p>Not Started</p>
+          </cell>
+          <cell>
+            <p>You have yet to attempt this outcome.</p>
+          </cell>
+        </row>
+      </tabular>
+
+      <p>
+        Suppose an exam includes three questions for StF 2. I review your
+        answers together and give you one rating of <q>Meets Standards</q>.
+        StF 2 is now <q>Complete</q> because you only need to meet the
+        standard once.
+      </p>
+
+      <p>
+        Now suppose a unit exam includes four questions for StA 2. You
+        receive <q>Needs Minor Revisions</q> for that set of questions.
+        During our meeting, your explanation shows that you understand
+        the material, so I change the rating for your original attempt
+        to <q>Meets Standards</q>. You now have one of the two successful
+        attempts you need. StA 2 is still <q>In Progress</q>.
+      </p>
+
+      <p>
+        During the scheduled retake period, you choose to attempt just
+        StA 2. If you meet the standard on the new set of questions, you
+        have two successful attempts. StA 2 is now <q>Complete</q>, and
+        you can skip the entire StA 2 section on the final exam.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Course Outcomes</title>
+
+      <p>
+        <dl>
+          <li>
+            <title>StF 1</title>
+            <p>Describing and measuring numerical data</p>
+          </li>
+
+          <li>
+            <title>StF 2</title>
+            <p>Describing and measuring categorical data</p>
+          </li>
+
+          <li>
+            <title>StF 3</title>
+            <p>Random variables</p>
+          </li>
+
+          <li>
+            <title>StF 4</title>
+            <p>Binomial distribution</p>
+          </li>
+
+          <li>
+            <title>StF 5</title>
+            <p>Normal distribution</p>
+          </li>
+
+          <li>
+            <title>StF 6</title>
+            <p>Point estimates and sampling distributions</p>
+          </li>
+
+          <li>
+            <title>StF 7</title>
+            <p>Basics of confidence intervals</p>
+          </li>
+
+          <li>
+            <title>StF 8</title>
+            <p>Basics of hypothesis testing</p>
+          </li>
+
+          <li>
+            <title>StA 1</title>
+            <p>Inference for a single proportion</p>
+          </li>
+
+          <li>
+            <title>StA 2</title>
+            <p>Inference for two proportions</p>
+          </li>
+
+          <li>
+            <title>StA 3</title>
+            <p>Inference for three or more proportions</p>
+          </li>
+
+          <li>
+            <title>StA 4</title>
+            <p>Inference for two categorical variables</p>
+          </li>
+
+          <li>
+            <title>StA 5</title>
+            <p>Inference for a single mean</p>
+          </li>
+
+          <li>
+            <title>StA 6</title>
+            <p>Inference for paired means</p>
+          </li>
+
+          <li>
+            <title>StA 7</title>
+            <p>Inference for two independent means</p>
+          </li>
+
+          <li>
+            <title>StA 8</title>
+            <p>Inference for three or more means</p>
+          </li>
+
+          <li>
+            <title>StA 9</title>
+            <p>Residuals and correlation</p>
+          </li>
+
+          <li>
+            <title>StA 10</title>
+            <p>Least squares regression and <m>R^2</m></p>
+          </li>
+
+          <li>
+            <title>StA 11</title>
+            <p>Inference for linear regression</p>
+          </li>
+
+          <li>
+            <title>PPP 1</title>
+            <p>Prepare, Participate, and Practice</p>
+          </li>
+
+        </dl>
+      </p>
+    </paragraphs>
+  </subsection>
+
+  <subsection>
+    <title>Grading Scale</title>
+
+    <p>
+      Your final course grade is determined by the number of course
+      outcomes you successfully complete throughout the semester.
+      Each of the 20 course outcomes contributes equally toward
+      your final grade.
+    </p>
+
+    <tabular halign="center" row-headers="yes"
+            top="minor" bottom="minor"
+            left="minor" right="minor">
+      <col width="35%"/>
+      <col width="45%"/>
+
+      <row header="yes" bottom="medium">
+        <cell><p>Letter Grade</p></cell>
+        <cell><p>Completed Outcomes</p></cell>
+      </row>
+
+      <row>
+        <cell>A</cell>
+        <cell>18-20</cell>
+      </row>
+      <row>
+        <cell>A-</cell>
+        <cell>17</cell>
+      </row>
+      <row>
+        <cell>B+</cell>
+        <cell>16</cell>
+      </row>
+      <row>
+        <cell>B</cell>
+        <cell>15</cell>
+      </row>
+      <row>
+        <cell>B-</cell>
+        <cell>14</cell>
+      </row>
+      <row>
+        <cell>C+</cell>
+        <cell>13</cell>
+      </row>
+      <row>
+        <cell>C</cell>
+        <cell>12</cell>
+      </row>
+      <row>
+        <cell>D</cell>
+        <cell>10-11</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>0-9</cell>
+      </row>
+    </tabular>
+  </subsection>
+
+  <subsection>
+    <title>Winter 2027 Course Calendar</title>
+
+    <paragraphs>
+      <title>January 2027</title>
+
+      <image source="images/syllabus/january-2027.png" width="100%">
+        <shortdescription>Our first class is January 11. We will not meet on January 18. See the table below for topics and homework deadlines.</shortdescription>
+      </image>
+
+      <table>
+        <title>January classes and deadlines</title>
+        <tabular halign="left" valign="top" row-headers="yes" top="minor" bottom="minor">
+          <col width="20%"/>
+          <col width="21%"/>
+          <col width="39%"/>
+          <col width="20%"/>
+          <row header="yes" bottom="medium">
+            <cell><p>Date</p></cell>
+            <cell><p>Outcome or activity</p></cell>
+            <cell><p>Topic or details</p></cell>
+            <cell><p>Homework due</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Jan 11</p></cell>
+            <cell><p>StF 1</p></cell>
+            <cell><p>Describing and measuring numerical data</p></cell>
+            <cell><p>Tue, Jan 19</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Jan 13</p></cell>
+            <cell><p>StF 2</p></cell>
+            <cell><p>Describing and measuring categorical data</p></cell>
+            <cell><p>Sun, Jan 24</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Jan 18</p></cell>
+            <cell><p>No class</p></cell>
+            <cell><p>We meet again on Wednesday, January 20.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Jan 20</p></cell>
+            <cell><p>StF 3</p></cell>
+            <cell><p>Random variables</p></cell>
+            <cell><p>Tue, Jan 26</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Jan 25</p></cell>
+            <cell><p>StF 5</p></cell>
+            <cell><p>Normal distribution</p></cell>
+            <cell><p>Sun, Jan 31</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Jan 27</p></cell>
+            <cell><p>StF 4</p></cell>
+            <cell><p>Binomial distribution</p></cell>
+            <cell><p>Tue, Feb 2</p></cell>
+          </row>
+        </tabular>
+      </table>
+    </paragraphs>
+
+    <paragraphs>
+      <title>February 2027</title>
+
+      <image source="images/syllabus/february-2027.png" width="100%">
+        <shortdescription>February 1 is an R-day. Exam 1 is on February 3, and the retake period is February 15-19. See the table below for details.</shortdescription>
+      </image>
+
+      <table>
+        <title>February classes and deadlines</title>
+        <tabular halign="left" valign="top" row-headers="yes" top="minor" bottom="minor">
+          <col width="20%"/>
+          <col width="21%"/>
+          <col width="39%"/>
+          <col width="20%"/>
+          <row header="yes" bottom="medium">
+            <cell><p>Date</p></cell>
+            <cell><p>Outcome or activity</p></cell>
+            <cell><p>Topic or details</p></cell>
+            <cell><p>Homework due</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Feb 1</p></cell>
+            <cell><p>R-day</p></cell>
+            <cell><p>Exam 1 is on February 3.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Feb 3</p></cell>
+            <cell><p>Exam 1</p></cell>
+            <cell><p>You may retake this exam once from February 15 through February 19.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Feb 8</p></cell>
+            <cell><p>StF 6</p></cell>
+            <cell><p>Point estimates and sampling distributions</p></cell>
+            <cell><p>Sun, Feb 14</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Feb 10</p></cell>
+            <cell><p>StF 7</p></cell>
+            <cell><p>Basics of confidence intervals</p></cell>
+            <cell><p>Tue, Feb 16</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Feb 15</p></cell>
+            <cell><p>StF 8</p></cell>
+            <cell><p>Basics of hypothesis testing</p></cell>
+            <cell><p>Sun, Feb 21</p></cell>
+          </row>
+          <row>
+            <cell><p>Feb 15-19</p></cell>
+            <cell><p>Exam 1 retake</p></cell>
+            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Feb 17</p></cell>
+            <cell><p>StA 1</p></cell>
+            <cell><p>Inference for a single proportion</p></cell>
+            <cell><p>Tue, Feb 23</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Feb 22</p></cell>
+            <cell><p>StA 2</p></cell>
+            <cell><p>Inference for two proportions</p></cell>
+            <cell><p>Sun, Mar 7</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Feb 24</p></cell>
+            <cell><p>StA 3</p></cell>
+            <cell><p>Inference for three or more proportions</p></cell>
+            <cell><p>Tue, Mar 9</p></cell>
+          </row>
+        </tabular>
+      </table>
+    </paragraphs>
+
+    <paragraphs>
+      <title>March 2027</title>
+
+      <image source="images/syllabus/march-2027.png" width="100%">
+        <shortdescription>No class March 1 or 3. March 10 is an R-day. Exam 2 is March 15. Retakes March 29-April 2. See the table below for details.</shortdescription>
+      </image>
+
+      <table>
+        <title>March classes and deadlines</title>
+        <tabular halign="left" valign="top" row-headers="yes" top="minor" bottom="minor">
+          <col width="20%"/>
+          <col width="21%"/>
+          <col width="39%"/>
+          <col width="20%"/>
+          <row header="yes" bottom="medium">
+            <cell><p>Date</p></cell>
+            <cell><p>Outcome or activity</p></cell>
+            <cell><p>Topic or details</p></cell>
+            <cell><p>Homework due</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Mar 1</p></cell>
+            <cell><p>No class</p></cell>
+            <cell><p>We meet again on Monday, March 8.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Mar 3</p></cell>
+            <cell><p>No class</p></cell>
+            <cell><p>We meet again on Monday, March 8.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Mar 8</p></cell>
+            <cell><p>StA 4</p></cell>
+            <cell><p>Inference for two categorical variables</p></cell>
+            <cell><p>Sun, Mar 14</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Mar 10</p></cell>
+            <cell><p>R-day</p></cell>
+            <cell><p>Exam 2 is on March 15.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Mar 15</p></cell>
+            <cell><p>Exam 2</p></cell>
+            <cell><p>You may retake this exam once from March 29 through April 2.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Mar 17</p></cell>
+            <cell><p>StA 5</p></cell>
+            <cell><p>Inference for a single mean</p></cell>
+            <cell><p>Tue, Mar 23</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Mar 22</p></cell>
+            <cell><p>StA 6</p></cell>
+            <cell><p>Inference for paired means</p></cell>
+            <cell><p>Sun, Mar 28</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Mar 24</p></cell>
+            <cell><p>StA 7</p></cell>
+            <cell><p>Inference for two independent means</p></cell>
+            <cell><p>Tue, Mar 30</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Mar 29</p></cell>
+            <cell><p>StA 8</p></cell>
+            <cell><p>Inference for three or more means</p></cell>
+            <cell><p>Sun, Apr 4</p></cell>
+          </row>
+          <row>
+            <cell><p>Mar 29-Apr 2</p></cell>
+            <cell><p>Exam 2 retake</p></cell>
+            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Mar 31</p></cell>
+            <cell><p>StA 9</p></cell>
+            <cell><p>Residuals and correlation</p></cell>
+            <cell><p>Tue, Apr 6</p></cell>
+          </row>
+        </tabular>
+      </table>
+    </paragraphs>
+
+    <paragraphs>
+      <title>April 2027</title>
+
+      <image source="images/syllabus/april-2027.png" width="100%">
+        <shortdescription>Exam 3 is April 12. Retakes April 19-23. Final project due April 23. Final exam April 26. See the table below for details.</shortdescription>
+      </image>
+
+      <table>
+        <title>April classes and deadlines</title>
+        <tabular halign="left" valign="top" row-headers="yes" top="minor" bottom="minor">
+          <col width="20%"/>
+          <col width="21%"/>
+          <col width="39%"/>
+          <col width="20%"/>
+          <row header="yes" bottom="medium">
+            <cell><p>Date</p></cell>
+            <cell><p>Outcome or activity</p></cell>
+            <cell><p>Topic or details</p></cell>
+            <cell><p>Homework due</p></cell>
+          </row>
+          <row>
+            <cell><p>Apr 1-2</p></cell>
+            <cell><p>Exam 2 retake</p></cell>
+            <cell><p>The retake period that began March 29 ends April 2 at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Apr 5</p></cell>
+            <cell><p>StA 10</p></cell>
+            <cell><p>Least squares regression and <m>R^2</m></p></cell>
+            <cell><p>Sun, Apr 11</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Apr 7</p></cell>
+            <cell><p>StA 11</p></cell>
+            <cell><p>Inference for linear regression</p></cell>
+            <cell><p>Tue, Apr 13</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Apr 12</p></cell>
+            <cell><p>Exam 3</p></cell>
+            <cell><p>You may retake this exam once from April 19 through April 23.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Apr 14</p></cell>
+            <cell><p>Project day</p></cell>
+            <cell><p>Work on your final project in lab. The project is due April 23.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Apr 19</p></cell>
+            <cell><p>Project day</p></cell>
+            <cell><p>Work on your final project in lab. The project is due April 23.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Apr 19-23</p></cell>
+            <cell><p>Exam 3 retake</p></cell>
+            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Wed, Apr 21</p></cell>
+            <cell><p>Project day</p></cell>
+            <cell><p>This is the last project lab before the April 23 deadline.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Fri, Apr 23</p></cell>
+            <cell><p>Final project due</p></cell>
+            <cell><p>Submit your final project. Today is also the last day to retake Exam 3.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
+            <cell><p>Mon, Apr 26</p></cell>
+            <cell><p>Final exam</p></cell>
+            <cell><p>The exam is cumulative. Answer only the sets of questions for the StF and StA outcomes you still need.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+        </tabular>
+      </table>
+    </paragraphs>
+  </subsection>
+
+  <subsection>
+    <title>Withdrawal Policy</title>
+
+    <p>
+      Please consult an academic advisor and the Student Financial Services
+      Center before withdrawing from any course. They can help you understand
+      the possible effects that withdrawing may have on your degree progress and
+      financial aid.
+    </p>
+
+    <p>
+      See
+      <url href="https://www.svsu.edu/officeoftheregistrar/policiescatalog/withdrawals/">
+        SVSU's withdrawal information
+      </url>
+      for additional details.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Important Dates</title>
+
+    <p>
+      <ul>
+        <li>
+          <p>
+            September 4, 2026, is the last day to withdraw with a 100% refund
+            and have the course deleted.
+          </p>
+        </li>
+        <li>
+          <p>
+            September 18, 2026, is the last day to withdraw with a 100% refund
+            and a <q>W</q> grade.
+          </p>
+        </li>
+        <li>
+          <p>
+            October 2, 2026, is the last day to withdraw with a 50% refund and
+            a <q>W</q> grade.
+          </p>
+        </li>
+        <li>
+          <p>
+            November 13, 2026, is the last day to withdraw with a <q>W</q>
+            grade.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Academic Integrity Policy</title>
+
+    <p>
+      In MATH 132A, any occurrence of cheating or academic dishonesty may be
+      officially documented. The student or students involved may then receive a
+      copy of the documentation. The first occurrence may result in failure of
+      the coursework and will be reported to the Office of Student Conduct
+      Programs for the record. Any additional occurrence will be reported to the
+      Office of Student Conduct Programs for adjudication.
+    </p>
+
+    <p>
+      You may work in groups or with tutors on homework and lab reports, but you must complete your own work. Quizzes must be completed
+      independently without resources. Inappropriate use of laptops, cell phones,
+      calculators, tablets, websites, outside assistance, or other resources is
+      considered cheating. If you are unsure whether something is permitted, ask
+      your instructor before using it.
+    </p>
+
+    <p>
+      See
+      <url href="https://www.svsu.edu/studentconductprograms/academicintegrity/academicintegritypolicy/">
+        SVSU's Academic Integrity Policy
+      </url>
+      for additional information.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Disability Statement</title>
+
+    <p>
+      Students with disabilities that may restrict their full participation in
+      course activities are encouraged to meet with the instructor or contact
+      the SVSU Office of Accessibility Resources and Accommodations, located in
+      Wickes 260, at 964-7000 for assistance.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Non-Discrimination Statement</title>
+
+    <p>
+      SVSU does not discriminate based on race, religion, color, gender, sexual
+      orientation, national origin, age, physical impairment, disability, or
+      veteran status in the provision of education, employment, and other
+      services.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Land Acknowledgment Statement</title>
+
+    <p>
+      At Saginaw Valley State University, we recognize that we are located on the
+      ancestral homelands of the Anishinaabe, Wyandot, and Sauk. We specifically
+      acknowledge the Saginaw Chippewa Tribe and the land ceded in the Saginaw
+      Treaty of 1819, on which we reside. We appreciate the importance of
+      preserving and honoring the traditions of Indigenous People who are an
+      integral part of our shared history. As we pledge to serve as responsible
+      stewards of the land, we endeavor for this history to inform our teaching,
+      scholarship, and commitment to community.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Tentative Syllabus</title>
+
+    <p>
+      This syllabus and course schedule are subject to change if class needs
+      warrant changes due to illness, inclement weather, or other circumstances.
+    </p>
+  </subsection>
+</section>
