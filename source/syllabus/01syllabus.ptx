@@ -53,11 +53,11 @@
     </p>
 
     <p>
-      <alert>Note:</alert> Please do not contact your instructor via Canvas. Only use his email or phone above.
+      <alert>Note:</alert> Please do not contact me via Canvas. Only use my email or phone above.
     </p>
 
     <p>
-      <alert>Note:</alert> If you need a more private appoinment to discuss grades or another personal matter, additional student hours can be made to meet in my office or via ZOOM.
+      <alert>Note:</alert> If you need a more private appointment to discuss grades or another personal matter, additional student hours can be made to meet in my office or via ZOOM.
     </p>
   </subsection>
 
@@ -102,12 +102,12 @@
   <subsection>
     <title>Course Description</title>
     <p>
-      In this introduction to statistical methodology, students identify methods of acquiring, organizing and analyzing data so as to make decisions and respond to arguments. Topics include graphical representation of data, probability distributions, confidence intervals and hypothesis test, parametric and non-parametric techniques, regression and correlation, and analysis of variance. Includes applications from many arenas such as business, politics, medicine and health, the social and behavioral sciences, education and environmental science.
+      In this introduction to statistical methodology, students identify methods of acquiring, organizing and analyzing data so as to make decisions and respond to arguments. Topics include graphical representation of data, probability distributions, confidence intervals and hypothesis testing, parametric and non-parametric techniques, regression and correlation, and analysis of variance. Includes applications from many arenas such as business, politics, medicine and health, the social and behavioral sciences, education and environmental science.
     </p>
   </subsection>
 
   <subsection>
-    <title>Course Matrials</title>
+    <title>Course Materials</title>
     <p>
       <dl>
         <li>
@@ -122,7 +122,7 @@
         <li>
           <title>Software</title>
           <p>
-            A statistical program called R via R studio to perform statistical calculations in this course. This is free software. There will tutorial videos and lectures provided to learn this program.
+            You will use R through RStudio to perform statistical calculations throughout this course. Both programs are free. Tutorial videos and in-class instruction will be provided to help you learn how to use the software.
           </p>
         </li>
       </dl>
@@ -132,7 +132,36 @@
   <subsection>
     <title>Course Objectives</title>
     <p>
-      This General Education course introduces fundamental algebraic terminology and skills; demonstrates how ingenuity and creativity are essential in developing mathematical models to solve real world problems; cultivates critical thinking and logical reasoning for effective problem solving and rational decision-making in a complex technological society; and develops communication skills for translating real world situations into symbolic mathematical relationships and for interpreting mathematical results within their real world contexts.
+      This course develops your ability to use statistical reasoning to solve real-world problems, make informed decisions, and
+      critically evaluate claims supported by numerical and statistical evidence. You will learn to organize, visualize, and summarize data,
+      select and apply appropriate statistical methods, use statistical software to analyze data, and interpret results within the context
+      of the problem. You will also develop the ability to communicate statistical findings clearly.
+    </p>
+
+    <p>
+      This course satisfies SVSU's General Education requirements for Category 3 (Numerical Understanding). Upon successful completion
+      of this course, you will be able to
+      <ul>
+        <li>
+          <p>Understand and manipulate numerical data.</p>
+        </li>
+        <li>
+          <p>
+            Demonstrate problem-solving skills and quantitative reasoning
+            appropriate to the discipline.
+          </p>
+        </li>
+        <li>
+          <p>
+            Respond to arguments and positions based on numbers
+            and/or statistics.
+          </p>
+        </li>
+        <li>
+          <p>Apply critical thinking skills when evaluating numerical
+            and statistical information.</p>
+        </li>
+      </ul>
     </p>
   </subsection>
 
@@ -273,33 +302,73 @@
         <row>
           <cell><p>Exam 1</p></cell>
           <cell><p>February 3</p></cell>
-          <cell><p>February 15-19</p></cell>
+          <cell><p>February 10-19</p></cell>
         </row>
 
         <row>
           <cell><p>Exam 2</p></cell>
           <cell><p>March 15</p></cell>
-          <cell><p>March 29-April 2</p></cell>
+          <cell><p>March 24-April 2</p></cell>
         </row>
 
         <row>
           <cell><p>Exam 3</p></cell>
           <cell><p>April 12</p></cell>
-          <cell><p>April 19-23</p></cell>
+          <cell><p>April 15-23</p></cell>
         </row>
       </tabular>
 
       <p>
-        On the retake, you may choose any unfinished outcomes from that
-        unit. This includes Statistical Applications outcomes for which
-        you have already met the standard once.
+        When taking an exam retake, you may select any unfinished
+        outcomes from that unit. This includes outcomes you did not
+        attempt on the original exam and StA outcomes for which you have already met the standard once. You do not need to notify me in advance of which outcomes you intend to attempt.
       </p>
 
       <p>
-        For each outcome you select, you will receive a new set of questions
-        that assesses the same skills. The changes go beyond substituting
-        different numbers into the original problems. Each set counts as
-        one additional attempt for that outcome.
+        For each outcome you select, you will receive a new set of
+        questions that assesses the same knowledge and skills. The
+        changes will go beyond simply substituting different numbers
+        into the original questions.
+      </p>
+
+      <p>
+        To schedule an exam retake, complete the following steps.
+      </p>
+
+      <p>
+        <ol>
+          <li>
+            <p>
+              Visit the
+              <url href="https://www.svsu.edu/testing/">SVSU Testing Center</url>
+              website.
+            </p>
+          </li>
+          <li>
+            <p>
+              Select <q>Schedule Your Test</q> and complete the
+              registration form.
+            </p>
+          </li>
+          <li>
+            <p>
+              Select an appointment that falls within the designated
+              retake period listed in the table above.
+            </p>
+          </li>
+        </ol>
+      </p>
+
+      <p>
+        You are responsible for scheduling and attending your exam
+        retake. I encourage you to schedule your appointment early
+        to ensure that a time is available that works with your
+        schedule.
+      </p>
+
+      <p>
+        <alert>If you miss your scheduled appointment, you forfeit
+        your retake opportunity for that unit.</alert>
       </p>
     </paragraphs>
 
@@ -312,9 +381,23 @@
           <li>
             <title>Final project</title>
             <p>
-              The final project gives you another opportunity to meet the
-              standard for Statistical Applications outcomes. I will share
-              the project instructions separately.
+              The final project provides an opportunity to apply
+              the statistical knowledge and skills you have developed
+              throughout the semester. You will select which
+              Statistical Applications (StA) outcomes you wish
+              to demonstrate through your project.
+            </p>
+
+            <p>
+              The final project is an individual assignment.
+              Each outcome you choose to demonstrate provides
+              an additional opportunity to meet the standard
+              for that outcome.
+            </p>
+
+            <p>
+              Additional instructions and expectations for the
+              final project will be provided separately.
             </p>
 
             <p><alert>The final project is due at 11:59 PM on April 23rd.</alert></p>
@@ -323,10 +406,32 @@
           <li>
             <title>Cumulative final exam</title>
             <p>
-              The final exam covers all three units. Answer only the sets
-              of questions for the StF and StA outcomes you still need.
-              You may skip the entire set for any outcome marked
-              <q>Complete</q>.
+              The final exam is cumulative and covers all three
+              units of the course. You will select which outcomes you still need to complete. Answer the
+              entire set of questions associated with each
+              outcome you select.
+            </p>
+
+            <p>
+              <alert>Final projects will not be graded before
+              the final exam.</alert>
+            </p>
+
+            <p>
+              If you have attempted to meet the standard for an
+              outcome through your final project, you may also
+              attempt that same outcome on the final exam. Doing
+              so provides an additional opportunity to meet the
+              standard if your final project does not demonstrate
+              the required understanding.
+            </p>
+
+            <p>
+              It is your responsibility to determine which outcomes
+              to attempt on the final exam. If you are uncertain
+              whether your final project will meet the standard
+              for a particular outcome, I encourage you to attempt
+              that outcome on the final exam as well.
             </p>
 
             <p><alert>The final exam will take place at 8:30 AM on April 26th.</alert></p>
@@ -409,16 +514,35 @@
       <title>How to Address Minor Revisions</title>
 
       <p>
-        If you receive <alert>Needs Minor Revisions</alert>, you may meet with me
-        outside of class to explain your work verbally. Be ready to walk me
-        through your reasoning and explain how you would correct the mistake.
+        If you receive <alert>Needs Minor Revisions</alert> for an
+        outcome on a unit exam, you may meet with me outside of class
+        to explain your work verbally. This meeting may take place
+        in person or via Zoom.
+      </p>
+
+      <p>
+        During our meeting, you should be prepared to explain your
+        original reasoning, identify your mistake, and explain how
+        you would correct it.
       </p>
 
       <p>
         Meeting with me does not guarantee credit. If your explanation
-        demonstrates that you understand the material, I will change your
-        original rating to <q>Meets Standards</q>. You earn credit for
-        the original attempt without using a retake.
+        demonstrates that you understand the material, I will change
+        your original rating to <q>Meets Standards</q>. You will earn
+        credit for the original attempt.
+      </p>
+
+      <p>
+        You have <alert>three days</alert> from the date you receive
+        your exam results to address any minor revisions. All minor
+        revisions must be addressed before you take the corresponding
+        exam retake.
+      </p>
+
+      <p>
+        Minor revisions are not available for the final project or
+        the final exam.
       </p>
     </paragraphs>
 
@@ -674,7 +798,7 @@
       <title>January 2027</title>
 
       <image source="images/syllabus/january-2027.png" width="100%">
-        <shortdescription>Our first class is January 11. We will not meet on January 18. See the table below for topics and homework deadlines.</shortdescription>
+        <shortdescription>Our first class is January 11. We will not meet on January 18 due to Martin Luther King Jr. Day. See the table below for topics and homework deadlines.</shortdescription>
       </image>
 
       <table>
@@ -705,7 +829,7 @@
           <row>
             <cell><p>Mon, Jan 18</p></cell>
             <cell><p>No class</p></cell>
-            <cell><p>We meet again on Wednesday, January 20.</p></cell>
+            <cell><p>Martin Luther King Jr. Day</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
@@ -716,14 +840,14 @@
           </row>
           <row>
             <cell><p>Mon, Jan 25</p></cell>
-            <cell><p>StF 5</p></cell>
-            <cell><p>Normal distribution</p></cell>
+            <cell><p>StF 4</p></cell>
+            <cell><p>Binomial distribution</p></cell>
             <cell><p>Sun, Jan 31</p></cell>
           </row>
           <row>
             <cell><p>Wed, Jan 27</p></cell>
-            <cell><p>StF 4</p></cell>
-            <cell><p>Binomial distribution</p></cell>
+            <cell><p>StF 5</p></cell>
+            <cell><p>Normal distribution</p></cell>
             <cell><p>Tue, Feb 2</p></cell>
           </row>
         </tabular>
@@ -734,7 +858,7 @@
       <title>February 2027</title>
 
       <image source="images/syllabus/february-2027.png" width="100%">
-        <shortdescription>February 1 is an R-day. Exam 1 is on February 3, and the retake period is February 15-19. See the table below for details.</shortdescription>
+        <shortdescription>February 1 is a Project Day. Exam 1 is on February 3, and the retake period is February 10-19. See the table below for details.</shortdescription>
       </image>
 
       <table>
@@ -752,14 +876,14 @@
           </row>
           <row>
             <cell><p>Mon, Feb 1</p></cell>
-            <cell><p>R-day</p></cell>
+            <cell><p>Project Day</p></cell>
             <cell><p>Exam 1 is on February 3.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
             <cell><p>Wed, Feb 3</p></cell>
             <cell><p>Exam 1</p></cell>
-            <cell><p>You may retake this exam once from February 15 through February 19.</p></cell>
+            <cell><p>StF 1 - StF 5</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
@@ -775,16 +899,16 @@
             <cell><p>Tue, Feb 16</p></cell>
           </row>
           <row>
+            <cell><p>Feb 10-19</p></cell>
+            <cell><p>Exam 1 retake</p></cell>
+            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
             <cell><p>Mon, Feb 15</p></cell>
             <cell><p>StF 8</p></cell>
             <cell><p>Basics of hypothesis testing</p></cell>
             <cell><p>Sun, Feb 21</p></cell>
-          </row>
-          <row>
-            <cell><p>Feb 15-19</p></cell>
-            <cell><p>Exam 1 retake</p></cell>
-            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
-            <cell><p>N/A</p></cell>
           </row>
           <row>
             <cell><p>Wed, Feb 17</p></cell>
@@ -812,7 +936,7 @@
       <title>March 2027</title>
 
       <image source="images/syllabus/march-2027.png" width="100%">
-        <shortdescription>No class March 1 or 3. March 10 is an R-day. Exam 2 is March 15. Retakes March 29-April 2. See the table below for details.</shortdescription>
+        <shortdescription>No class March 1 or 3 due to Spring Break. March 10 is a Project Day. Exam 2 is March 15. Retakes March 24-April 2. See the table below for details.</shortdescription>
       </image>
 
       <table>
@@ -831,7 +955,7 @@
           <row>
             <cell><p>Mon, Mar 1</p></cell>
             <cell><p>No class</p></cell>
-            <cell><p>We meet again on Monday, March 8.</p></cell>
+            <cell><p>Spring Break</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
@@ -848,14 +972,14 @@
           </row>
           <row>
             <cell><p>Wed, Mar 10</p></cell>
-            <cell><p>R-day</p></cell>
+            <cell><p>Project Day</p></cell>
             <cell><p>Exam 2 is on March 15.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
             <cell><p>Mon, Mar 15</p></cell>
             <cell><p>Exam 2</p></cell>
-            <cell><p>You may retake this exam once from March 29 through April 2.</p></cell>
+            <cell><p>StF 6 - StF 8 and StA 1 - StA 4</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
@@ -877,16 +1001,16 @@
             <cell><p>Tue, Mar 30</p></cell>
           </row>
           <row>
+            <cell><p>Mar 24-Apr 2</p></cell>
+            <cell><p>Exam 2 retake</p></cell>
+            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
             <cell><p>Mon, Mar 29</p></cell>
             <cell><p>StA 8</p></cell>
             <cell><p>Inference for three or more means</p></cell>
             <cell><p>Sun, Apr 4</p></cell>
-          </row>
-          <row>
-            <cell><p>Mar 29-Apr 2</p></cell>
-            <cell><p>Exam 2 retake</p></cell>
-            <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
-            <cell><p>N/A</p></cell>
           </row>
           <row>
             <cell><p>Wed, Mar 31</p></cell>
@@ -902,7 +1026,7 @@
       <title>April 2027</title>
 
       <image source="images/syllabus/april-2027.png" width="100%">
-        <shortdescription>Exam 3 is April 12. Retakes April 19-23. Final project due April 23. Final exam April 26. See the table below for details.</shortdescription>
+        <shortdescription>Exam 3 is April 12. Retakes April 15-23. Final project due April 23. Final exam April 26. See the table below for details.</shortdescription>
       </image>
 
       <table>
@@ -921,7 +1045,7 @@
           <row>
             <cell><p>Apr 1-2</p></cell>
             <cell><p>Exam 2 retake</p></cell>
-            <cell><p>The retake period that began March 29 ends April 2 at the Testing Center.</p></cell>
+            <cell><p>The retake period that began March 24 ends April 2 at the Testing Center.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
@@ -939,30 +1063,30 @@
           <row>
             <cell><p>Mon, Apr 12</p></cell>
             <cell><p>Exam 3</p></cell>
-            <cell><p>You may retake this exam once from April 19 through April 23.</p></cell>
+            <cell><p>StA 5 - StA 11</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
             <cell><p>Wed, Apr 14</p></cell>
-            <cell><p>Project day</p></cell>
+            <cell><p>Project Day</p></cell>
             <cell><p>Work on your final project in lab. The project is due April 23.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
-            <cell><p>Mon, Apr 19</p></cell>
-            <cell><p>Project day</p></cell>
-            <cell><p>Work on your final project in lab. The project is due April 23.</p></cell>
-            <cell><p>N/A</p></cell>
-          </row>
-          <row>
-            <cell><p>Apr 19-23</p></cell>
+            <cell><p>Apr 15-23</p></cell>
             <cell><p>Exam 3 retake</p></cell>
             <cell><p>Choose one day to retake the exam at the Testing Center.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
           <row>
+            <cell><p>Mon, Apr 19</p></cell>
+            <cell><p>Project Day</p></cell>
+            <cell><p>Work on your final project in lab. The project is due April 23.</p></cell>
+            <cell><p>N/A</p></cell>
+          </row>
+          <row>
             <cell><p>Wed, Apr 21</p></cell>
-            <cell><p>Project day</p></cell>
+            <cell><p>Project Day</p></cell>
             <cell><p>This is the last project lab before the April 23 deadline.</p></cell>
             <cell><p>N/A</p></cell>
           </row>
@@ -980,6 +1104,168 @@
           </row>
         </tabular>
       </table>
+    </paragraphs>
+  </subsection>
+
+  <subsection>
+    <title>Course Policies</title>
+
+    <paragraphs>
+      <title>Attendance and Participation</title>
+
+      <p>
+        I take attendance at each class meeting. Although attendance
+        does not directly affect your course grade, missing class
+        means you will miss the opportunity to earn participation
+        points for that day's in-class worksheet.
+      </p>
+
+      <p>
+        I understand that circumstances may arise that prevent you
+        from attending class. To allow for occasional absences,
+        you only need to earn 80% of the available points to complete
+        the Prepare, Participate, and Practice (PPP 1) outcome.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Late Work and Missed Assessments</title>
+
+      <p>
+        The following policies apply to late assignments and missed
+        assessments.
+      </p>
+
+      <p>
+        <dl>
+          <li>
+            <title>Readings and Discussions</title>
+            <p>
+              Readings and discussion board posts are intended to
+              prepare you for class. Late submissions will not
+              be accepted.
+            </p>
+          </li>
+
+          <li>
+            <title>In-Class Worksheets</title>
+            <p>
+              Worksheets are designed to assess your participation
+              during class. They cannot be made up or submitted late.
+            </p>
+          </li>
+
+          <li>
+            <title>Homework</title>
+            <p>
+              Homework may be submitted up to seven days after the
+              original due date. A 30% penalty will apply to late
+              homework submissions. Homework will not be accepted
+              after this seven-day period.
+            </p>
+          </li>
+
+          <li>
+            <title>Unit Exams</title>
+            <p>
+              If you know you will miss an exam, please contact me
+              as early as possible. If an unexpected circumstance
+              prevents you from attending an exam, you must contact
+              me no later than 24 hours after the scheduled exam
+              to be eligible for a makeup exam.
+            </p>
+
+            <p>
+              The earlier you communicate with me, the easier it
+              will be to make alternative arrangements.
+            </p>
+          </li>
+
+          <li>
+            <title>Exam Retakes</title>
+            <p>
+              You are responsible for scheduling and completing your exam retake at the Testing Center during the designated retake period. Extensions beyond this period will not be granted.
+            </p>
+          </li>
+
+          <li>
+            <title>Final Project</title>
+            <p>
+              Late submissions of the final project will only be
+              considered under extreme circumstances.
+            </p>
+          </li>
+
+          <li>
+            <title>Final Exam</title>
+            <p>
+              A makeup final exam will only be considered under
+              extreme circumstances.
+            </p>
+          </li>
+        </dl>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Artificial Intelligence</title>
+
+      <p>
+        The purpose of this course is to develop your ability to
+        think critically, analyze data, apply statistical methods,
+        and communicate your findings. To accurately assess your
+        understanding of these skills, the work you submit must
+        reflect your own knowledge and abilities.
+      </p>
+
+      <p>
+        The use of artificial intelligence (AI), including generative
+        AI, large language models (LLMs), and similar technologies,
+        is prohibited for the following purposes.
+      </p>
+
+      <p>
+        <ul>
+          <li><p>Answering homework questions.</p></li>
+          <li><p>Writing discussion board responses.</p></li>
+          <li><p>Generating computer code, including R code.</p></li>
+          <li><p>Writing statistical conclusions.</p></li>
+          <li><p>Writing summaries or interpretations of results.</p></li>
+        </ul>
+      </p>
+
+      <p>
+        <alert>The use of artificial intelligence for any purpose
+        during an exam, exam retake, or final exam is strictly
+        prohibited.</alert>
+      </p>
+
+      <p>
+        Any use of artificial intelligence that violates this policy
+        will be addressed in accordance with the Academic Integrity
+        Policy outlined in this syllabus. If you are unsure whether
+        a particular use of artificial intelligence is permitted,
+        please contact me before using it.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Communication</title>
+
+      <p>
+        Please use my university email address when contacting me
+        electronically. I will respond to emails within 48 hours.
+        Including <alert>MATH 132A</alert> in the subject line of
+        your email will help me identify your course and may result
+        in a quicker response.
+      </p>
+
+      <p>
+        I will use Canvas announcements to communicate important
+        course information, reminders, and changes to the course
+        schedule. You are responsible for regularly checking Canvas
+        and staying informed of any announcements.
+      </p>
     </paragraphs>
   </subsection>
 
@@ -1009,25 +1295,25 @@
       <ul>
         <li>
           <p>
-            September 4, 2026, is the last day to withdraw with a 100% refund
+            January 15, 2027, is the last day to withdraw with a 100% refund
             and have the course deleted.
           </p>
         </li>
         <li>
           <p>
-            September 18, 2026, is the last day to withdraw with a 100% refund
+            January 29, 2027, is the last day to withdraw with a 100% refund
             and a <q>W</q> grade.
           </p>
         </li>
         <li>
           <p>
-            October 2, 2026, is the last day to withdraw with a 50% refund and
+            February 12, 2027, is the last day to withdraw with a 50% refund and
             a <q>W</q> grade.
           </p>
         </li>
         <li>
           <p>
-            November 13, 2026, is the last day to withdraw with a <q>W</q>
+            March 26, 2027, is the last day to withdraw with a <q>W</q>
             grade.
           </p>
         </li>
@@ -1048,11 +1334,7 @@
     </p>
 
     <p>
-      You may work in groups or with tutors on homework and lab reports, but you must complete your own work. Quizzes must be completed
-      independently without resources. Inappropriate use of laptops, cell phones,
-      calculators, tablets, websites, outside assistance, or other resources is
-      considered cheating. If you are unsure whether something is permitted, ask
-      your instructor before using it.
+      You may work with classmates or tutors on homework, but you must submit your own work. Unit exams, exam retakes, the final exam, and the final project must be completed independently. Unauthorized use of laptops, cell phones, calculators, tablets, websites, outside assistance, or other resources is considered cheating. If you are unsure whether something is permitted, please ask me beforehand.
     </p>
 
     <p>
